@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timetable automation product tour | EDTEX</title>
+<meta name="description" content="A one-minute tour of Registro Timetable Automation: term data comes in, faculty share preferences, and the solver builds a clash-free timetable you can adjust.">
+<!-- seo:start -->
+<link rel="canonical" href="https://www.edtex.in/products/tour-timetabling">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EDTEX">
+<meta property="og:title" content="Timetable automation product tour | EDTEX">
+<meta property="og:description" content="A one-minute tour of Registro Timetable Automation: term data comes in, faculty share preferences, and the solver builds a clash-free timetable you can adjust.">
+<meta property="og:url" content="https://www.edtex.in/products/tour-timetabling">
+<meta property="og:image" content="https://www.edtex.in/assets/brand/edtex-social.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="EDTEX: elective bidding, timetables and Day 0 placements, without the spreadsheet weeks">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.edtex.in/assets/brand/edtex-social.jpg">
+<link rel="icon" href="assets/brand/favicon.ico" sizes="32x32">
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#0B0F19">
+<meta name="twitter:title" content="Timetable automation product tour | EDTEX">
+<meta name="twitter:description" content="A one-minute tour of Registro Timetable Automation: term data comes in, faculty share preferences, and the solver builds a clash-free timetable you can adjust.">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.edtex.in/products/tour-timetabling#webpage",
+   "url": "https://www.edtex.in/products/tour-timetabling",
+   "name": "Timetable automation product tour | EDTEX",
+   "description": "A one-minute tour of Registro Timetable Automation: term data comes in, faculty share preferences, and the solver builds a clash-free timetable you can adjust.",
+   "isPartOf": {
+    "@id": "https://www.edtex.in/#website"
+   },
+   "publisher": {
+    "@id": "https://www.edtex.in/#organization"
+   },
+   "inLanguage": "en",
+   "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.edtex.in/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Platform",
+      "item": "https://www.edtex.in/products"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Watch a term's timetable built, changed and published",
+      "item": "https://www.edtex.in/products/tour-timetabling"
+     }
+    ]
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "Timetable automation product tour",
+   "applicationCategory": "BusinessApplication",
+   "applicationSubCategory": "Higher education academic operations",
+   "operatingSystem": "Web browser",
+   "url": "https://www.edtex.in/products/tour-timetabling",
+   "description": "A one-minute tour of Registro Timetable Automation: term data comes in, faculty share preferences, and the solver builds a clash-free timetable you can adjust.",
+   "publisher": {
+    "@id": "https://www.edtex.in/#organization"
+   },
+   "provider": {
+    "@id": "https://www.edtex.in/#organization"
+   }
+  }
+ ]
+}
+</script>
+<!-- seo:end -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<style>
+
+.pt-sec{padding-top:72px!important}
+.pt{max-width:1080px;margin:0 auto}
+.pt-frame{position:relative;border-radius:8px;overflow:hidden;background:#fff;box-shadow:0 30px 70px -36px rgba(14,30,60,.55),0 0 0 1px var(--rule)}
+.pt-canvas{position:relative;width:1000px;height:560px;transform-origin:0 0;font-family:var(--sans);color:#0E1E3C;background:#F5F7FA;overflow:hidden;font-size:14px;line-height:1.4}
+.tw-bar{height:40px;display:flex;align-items:center;gap:12px;padding:0 16px;background:#fff;border-bottom:1px solid #DCE1EA;font-size:13px;color:#4A5468}
+.tw-bar .tdots{display:flex;gap:6px}.tw-bar .tdots i{width:9px;height:9px;border-radius:50%;background:#D5DAE3}
+.tw-bar b{color:#0E1E3C}
+.tw-path{font-variant-numeric:tabular-nums}
+.role{margin-left:auto;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:#0E1E3C;color:#fff;transition:background .4s,color .4s}
+.role.st{background:#E0A030;color:#0E1E3C}
+.tw-body{position:relative;height:520px}
+.ly{position:absolute;inset:0;opacity:0;transition:opacity .45s ease;pointer-events:none}
+.ly.on{opacity:1}
+.ap{display:flex;height:100%}
+.ly > .ap-side,.ly > .ap-main{height:100%}
+.ly{display:flex}
+.ap-side{width:180px;flex:none;background:#fff;border-right:1px solid #DCE1EA;padding:18px 14px}
+.ap-who{font-weight:600;font-size:13px;margin:0 0 16px;line-height:1.3}
+.ap-who small{display:block;font-weight:400;color:#4A5468;font-size:12px}
+.ap-side ul{list-style:none;margin:0;padding:0}
+.ap-side li{padding:8px 10px;border-radius:4px;font-size:13px;color:#4A5468;margin-bottom:2px}
+.ap-side li.on{background:#EEF2F9;color:#0E1E3C;font-weight:600}
+.ap-main{flex:1;position:relative;padding:22px 28px;overflow:hidden}
+.ap-h{display:flex;align-items:center;gap:14px;margin-bottom:18px;font-size:17px}
+.ap-h b{font-size:17px}
+.tag{font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;background:#EEF2F9;color:#0E1E3C}
+.tag.on,.tag.tlive{background:#0046CE;color:#fff;display:inline-flex;align-items:center;gap:6px}
+.tag.tlive i{width:7px;height:7px;border-radius:50%;background:#E0A030}
+.mtr{margin-left:auto;font-size:13px;color:#4A5468;display:flex;align-items:center;gap:6px}
+.mtr + .mtr{margin-left:18px}
+.mtr b{font-size:18px;color:#0E1E3C;font-variant-numeric:tabular-nums;min-width:28px;text-align:right}
+.okdot{width:10px;height:10px;border-radius:50%;border:2px solid #B8C0CF;transition:all .3s}
+.okdot.on{background:#0046CE;border-color:#0046CE}
+.fm{background:#fff;border:1px solid #DCE1EA;border-radius:6px;padding:6px 18px}
+.fr{display:flex;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid #EEF1F5;position:relative}
+.fr:last-child{border-bottom:0}
+.lb{width:200px;flex:none;font-size:13px;color:#4A5468}
+.fr em{font-style:normal;font-size:13px;color:#4A5468}
+.inp{display:inline-flex;align-items:center;height:32px;min-width:90px;padding:0 10px;border:1px solid #C9D0DC;border-radius:4px;background:#fff;font-size:14px;font-variant-numeric:tabular-nums;transition:border-color .2s,box-shadow .2s}
+.inp.sml{min-width:56px}.inp.wide{min-width:300px}
+.inp.sel{color:#4A5468;justify-content:space-between}
+.inp.sel::after{content:"";width:7px;height:7px;border-right:1.5px solid #0E1E3C;border-bottom:1.5px solid #0E1E3C;transform:rotate(45deg);margin-left:12px}
+.inp.sel.set{color:#0E1E3C}
+.inp.focus{border-color:#0046CE;box-shadow:0 0 0 3px rgba(0,70,206,.15)}
+.tdd{position:absolute;left:210px;top:46px;z-index:3;background:#fff;border:1px solid #DCE1EA;border-radius:4px;box-shadow:0 14px 30px -14px rgba(14,30,60,.4);padding:4px;display:none;width:300px}
+.tdd.open{display:block}
+.tdd span{display:block;padding:8px 10px;border-radius:3px;font-size:13px}
+.tdd span.hl{background:#EEF2F9}
+.tck{display:inline-flex;align-items:center;gap:7px;font-size:13px;margin-right:14px}
+.tck::before{content:"";width:15px;height:15px;border:1.5px solid #8A94A8;border-radius:3px;background:#fff;transition:all .2s}
+.tck.on::before{background:#0046CE url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-7' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E") center/12px no-repeat;border-color:#0046CE}
+.ap-btn{display:inline-flex;align-items:center;margin-top:18px;height:38px;padding:0 18px;border-radius:4px;background:#0E1E3C;color:#fff;font-weight:600;font-size:14px;transition:transform .15s,background .2s}
+.ap-btn.sml{margin-top:0;height:32px}
+.ap-btn.ghost{background:#fff;color:#0E1E3C;border:1px solid #0E1E3C}
+.ap-btn.press{transform:scale(.96);background:#0046CE}
+.ap-btn.ghost.press{color:#fff}
+.toast{position:absolute;right:24px;bottom:22px;background:#0E1E3C;color:#fff;font-size:13px;padding:11px 16px;border-radius:4px;border-left:3px solid #E0A030;opacity:0;transform:translateY(8px);transition:all .35s;max-width:420px}
+.toast.on{opacity:1;transform:none}
+.tb{background:#fff;border:1px solid #DCE1EA;border-radius:6px;overflow:hidden}
+.th,.tr{display:grid;grid-template-columns:1fr 170px 130px;align-items:center;gap:10px;padding:10px 16px}
+.th{font-size:12px;font-weight:600;color:#4A5468;background:#F5F7FA;border-bottom:1px solid #DCE1EA}
+.tr{border-bottom:1px solid #EEF1F5;transition:background .3s}
+.tr:last-child{border-bottom:0}
+.tr.hl{background:#FFF6E3}
+.c-n b{display:block;font-size:14px}.c-n small{font-size:12px;color:#4A5468}
+.c-l,.c-c{font-variant-numeric:tabular-nums;font-size:14px}
+.inp.bidf{min-width:64px;justify-content:flex-end;font-weight:600}
+.pill{font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;transition:all .3s}
+.pill.win{background:#E6ECFA;color:#0046CE}
+.pill.wrn{background:#FFF1D1;color:#6B4A00}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:18px}
+.kpis div{background:#fff;border:1px solid #DCE1EA;border-radius:6px;padding:12px 14px}
+.kpis b{display:block;font-size:24px;font-variant-numeric:tabular-nums;line-height:1.15;font-weight:600}
+.kpis span{font-size:12px;color:#4A5468}
+.kpis.sml b{font-size:22px}
+.tcap{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:#4A5468;margin:0 0 10px}
+.bars{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.bars li{display:grid;grid-template-columns:170px 1fr 70px;align-items:center;gap:12px;font-size:13px}
+.bars em{font-style:normal;text-align:right;color:#4A5468;font-variant-numeric:tabular-nums}
+.trk{position:relative;height:12px;background:#E4E8EF;border-radius:2px}
+.trk i{position:absolute;left:0;top:0;bottom:0;width:0;background:#0046CE;border-radius:2px;transition:width 2.4s cubic-bezier(.2,.7,.2,1)}
+.trk s{position:absolute;top:-4px;bottom:-4px;width:2px;background:#E0A030}
+.lg{display:flex;gap:18px;margin:14px 0 0;font-size:12px;color:#4A5468}
+.lg i{display:inline-block;width:12px;height:8px;margin-right:6px;vertical-align:middle}.lg .ld1{background:#0046CE}.lg .ls1{width:2px;height:12px;background:#E0A030}
+.alert{display:block;margin-top:16px;padding:10px 14px;background:#FFF6E3;border-left:3px solid #E0A030;border-radius:3px;font-size:13px;opacity:0;transform:translateY(6px);transition:all .4s}
+.alert.on{opacity:1;transform:none}
+.prog{height:6px;background:#E4E8EF;border-radius:3px;margin:18px 0 14px;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:#E0A030}
+.tsteps{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.tsteps li{display:flex;align-items:center;gap:10px;font-size:14px;color:#8A94A8;transition:color .3s}
+.tsteps li::before{content:"";width:18px;height:18px;border-radius:50%;border:2px solid #C9D0DC;flex:none;box-sizing:border-box;transition:all .3s}
+.tsteps li.run{color:#0E1E3C}
+.tsteps li.run::before{border-color:#0046CE;border-right-color:transparent;animation:spin .8s linear infinite}
+.tsteps li.fin{color:#0E1E3C}
+.tsteps li.fin::before{border-color:#0046CE;background:#0046CE url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-7' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E") center/11px no-repeat;animation:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+.res{margin-top:18px;background:#fff;border:1px solid #DCE1EA;border-left:3px solid #0046CE;border-radius:6px;padding:14px 16px;opacity:0;transform:translateY(8px);transition:all .45s}
+.res.on{opacity:1;transform:none}
+.res-h{margin:0 0 12px;font-weight:600;font-size:15px}
+.res .kpis{margin-bottom:0}
+.res .ap-btn{margin-top:14px}
+.two{display:grid;grid-template-columns:300px 1fr;gap:20px}
+.got{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.got li{background:#fff;border:1px solid #DCE1EA;border-radius:6px;padding:10px 12px 10px 38px;position:relative;opacity:0;transform:translateX(-8px);transition:all .4s}
+.got li.on{opacity:1;transform:none}
+.got li::before{content:"";position:absolute;left:12px;top:13px;width:16px;height:16px;border-radius:50%;background:#0046CE url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-7' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E") center/11px no-repeat}
+.got li.wait::before{background:#E0A030;content:"3";color:#0E1E3C;font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.got b{display:block;font-size:14px}.got small{font-size:12px;color:#4A5468}
+.ttw{position:relative;background:#fff;border:1px solid #DCE1EA;border-radius:6px;padding:12px}
+.wk{display:grid;grid-template-columns:44px repeat(5,1fr);grid-template-rows:20px repeat(4,56px);gap:4px}
+.wk .d{font-size:12px;font-weight:600;text-align:center}
+.wk .t{font-size:11px;color:#4A5468;align-self:center}
+.wk .cel{background:#F5F7FA;border-radius:3px}
+.blks{position:absolute;left:12px;right:12px;top:36px;bottom:42px}
+.tblk{position:absolute;left:calc(48px + (100% - 48px)/5*var(--c));top:calc(var(--r)*60px);width:calc((100% - 48px)/5 - 4px);height:56px;border-radius:3px;background:#E6ECFA;border-left:3px solid #0046CE;font-size:12px;font-weight:600;padding:6px;opacity:0;transform:scale(.9);transition:all .35s}
+.tblk.on{opacity:1;transform:none}
+.nc{margin:8px 0 0;font-size:12px;font-weight:600;color:#0046CE;opacity:0;transition:opacity .4s}
+.nc.on{opacity:1}
+.srch{display:flex;gap:10px;align-items:center;margin-bottom:14px}
+.who{background:#fff;border:1px solid #DCE1EA;border-radius:6px;padding:10px 14px;margin-bottom:12px;opacity:0;transition:opacity .4s}
+.who.on{opacity:1}
+.who b{display:block}.who small{color:#4A5468;font-size:12px}
+.log{list-style:none;margin:0;padding:0 0 0 14px;border-left:2px solid #DCE1EA}
+.log li{position:relative;padding:6px 0 6px 14px;font-size:13px;opacity:0;transform:translateY(6px);transition:all .4s}
+.log li.on{opacity:1;transform:none}
+.log li::before{content:"";position:absolute;left:-21px;top:11px;width:10px;height:10px;border-radius:50%;background:#fff;border:2px solid #0046CE}
+.log time{display:block;font-size:11px;font-weight:600;color:#4A5468;text-transform:uppercase;letter-spacing:.04em}
+.log li:nth-child(n+4)::before{background:#0046CE}
+.tc{position:absolute;left:0;top:0;z-index:20;transform:translate(820px,470px);transition:transform .75s cubic-bezier(.45,.05,.25,1);pointer-events:none}
+.tc svg{display:block;filter:drop-shadow(0 2px 3px rgba(0,0,0,.25))}
+.tc i{position:absolute;left:-12px;top:-12px;width:26px;height:26px;border-radius:50%;border:2px solid #0046CE;opacity:0}
+.tc.clk i{animation:clk .5s ease-out}
+@keyframes clk{0%{opacity:.9;transform:scale(.4)}100%{opacity:0;transform:scale(1.4)}}
+.pt-canvas.paused *{animation-play-state:paused!important}
+.pt-end{position:absolute;inset:0;background:rgba(11,15,25,.9);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;z-index:30}
+.pt-end[hidden]{display:none}
+.pt-end-k{margin:0 0 8px;color:var(--accent);font-weight:600}
+.pt-end-h{font-family:var(--serif);font-size:clamp(1.3rem,2.4vw,1.9rem);line-height:1.25;margin:0 0 24px;max-width:24ch}
+.pt-end-a{display:flex;gap:24px;align-items:center;flex-wrap:wrap;justify-content:center}
+button.link{background:none;border:0;padding:12px 0;font:inherit;font-weight:500;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.link-light{color:#fff}
+.pt-ctl{display:flex;align-items:flex-start;gap:16px;margin-top:20px}
+.pt-play{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.pt-play:hover{background:var(--blue)}
+.pt-play .i-play{display:none}
+.pt-play.is-paused .i-play{display:block}.pt-play.is-paused .i-pause{display:none}
+.pt-rail{flex:1;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.ch{width:100%;background:none;border:0;padding:0;text-align:left;cursor:pointer;font:inherit;color:var(--muted)}
+.ch .fill{display:block;height:4px;border-radius:2px;background:var(--rule);overflow:hidden;margin:20px 0 8px}
+.ch .fill i{display:block;height:100%;width:0;background:var(--ink)}
+.ch .lab{font-size:.85rem;line-height:1.3;display:block}
+.ch .lab b{font-weight:600}
+.ch.cur{color:var(--ink)}
+.ch.cur .lab{font-weight:600}
+.ch:hover{color:var(--ink)}
+.ch:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+.pt-cap{margin-top:24px;padding:20px 24px;background:#fff;border:1px solid var(--rule);border-left:3px solid var(--accent);border-radius:3px;min-height:132px}
+.pt-step{display:flex;gap:14px;align-items:center;margin:0 0 6px;font-size:.9rem;color:var(--muted)}
+.pt-role{font-size:.8rem;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--ink);color:#fff}
+.pt-role.st{background:var(--accent);color:var(--ink)}
+.pt-cap h3{font-size:1.3rem;margin:0 0 6px;letter-spacing:-.01em}
+.pt-cap p#pt-d{margin:0;color:var(--text);max-width:70ch}
+.pt-note{margin:12px 0 0;font-size:.88rem;color:var(--muted)}
+.pt-next{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pt-next a{display:flex;flex-direction:column;height:100%;padding:24px;background:#fff;border:1px solid var(--rule);border-radius:3px;color:var(--text);text-decoration:none;transition:border-color .2s}
+.pt-next a:hover{border-color:var(--ink)}
+.pt-next b{font-size:1.1rem;color:var(--ink);margin-bottom:6px}
+.pt-next span{color:var(--muted);font-size:1rem;margin-bottom:16px}
+.pt-next em{margin-top:auto;font-style:normal;font-weight:500;color:var(--blue)}
+@media (max-width:760px){
+  .pt-rail{grid-template-columns:repeat(7,1fr);gap:4px}
+  .ch .lab{display:none}
+  .ch .fill{margin:20px 0 0}
+  .pt-next{grid-template-columns:1fr}
+  .pt-cap{padding:16px 18px}
+}
+
+.role.fa,.pt-role.fa{background:#0046CE;color:#fff}
+.pt-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 auto 20px;max-width:1080px}
+.pt-tabs a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--rule);border-radius:999px;background:#fff;color:var(--ink);font-weight:500;text-decoration:none}
+.pt-tabs a:hover{border-color:var(--ink)}
+.pt-tabs a[aria-current="page"]{background:var(--ink);border-color:var(--ink);color:#fff}
+
+.imp{list-style:none;margin:0;padding:0;background:#fff;border:1px solid #DCE1EA;border-radius:6px}
+.imp li{display:grid;grid-template-columns:1fr 90px 130px;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid #EEF1F5;font-size:14px}
+.imp li:last-child{border-bottom:0}
+.imp b{font-variant-numeric:tabular-nums;text-align:right}
+.imp em{font-style:normal;font-size:12px;font-weight:600;justify-self:end;padding:3px 10px;border-radius:999px;background:#F1F3F7;color:#4A5468}
+.imp li.run em{background:#FFF1D1;color:#6B4A00}
+.imp li.ok em{background:#E6ECFA;color:#0046CE}
+.alert .fx{display:inline-block;margin-left:8px;padding:2px 10px;border-radius:3px;background:#0E1E3C;color:#fff;font-weight:600}
+.alert .inp{height:26px;margin-left:8px;vertical-align:middle}
+.alert.ok{background:#E6ECFA;border-left-color:#0046CE}
+.two2{display:grid;grid-template-columns:1fr 230px;gap:20px}
+.fg{display:grid;grid-template-columns:44px repeat(5,1fr);grid-template-rows:20px repeat(4,62px);gap:5px;background:#fff;border:1px solid #DCE1EA;border-radius:6px;padding:12px}
+.fg .d{font-size:12px;font-weight:600;text-align:center}.fg .t{font-size:11px;color:#4A5468;align-self:center}
+.fc{background:#F5F7FA;border-radius:3px;border:1px solid transparent;transition:all .25s}
+.fc.pref{background:#E6ECFA;border-color:#0046CE}
+.fc.na{background:repeating-linear-gradient(135deg,#FFF1D1 0 6px,#fff 6px 12px);border-color:#E0A030}
+.lg .lna{background:repeating-linear-gradient(135deg,#E0A030 0 2px,#fff 2px 4px);width:12px;height:10px}
+.fside{background:#fff;border:1px solid #DCE1EA;border-radius:6px;padding:14px}
+.cl1{margin:0 0 6px;font-size:13px}
+.fside .tck{display:flex;margin:8px 0}
+.two3{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.box{background:#fff;border:1px solid #DCE1EA;border-radius:6px;padding:14px 16px}
+.tck.blk2{display:flex;margin:10px 0;font-size:13px}
+.sld{display:grid;grid-template-columns:1fr;gap:6px;margin:12px 0 16px;font-size:13px;position:relative}
+.sld .st{position:relative;height:8px;background:#E4E8EF;border-radius:4px}
+.sld .st i{position:absolute;left:0;top:0;bottom:0;width:0;background:#0046CE;border-radius:4px}
+.sld .st i::after{content:"";position:absolute;right:-8px;top:-5px;width:16px;height:16px;border-radius:50%;background:#fff;border:2px solid #0046CE;box-sizing:border-box}
+.sld b{position:absolute;right:0;top:0;font-variant-numeric:tabular-nums}
+.ly .ttw{padding:12px}
+.ly .tblk{display:flex;flex-direction:column;gap:2px;transition:left .8s cubic-bezier(.3,.7,.2,1),top .8s cubic-bezier(.3,.7,.2,1),opacity .35s,transform .35s,box-shadow .3s,background .3s}
+.ly .tblk b{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ly .tblk small{font-size:11px;font-weight:400;color:#4A5468}
+.tblk.k1{border-left-color:#E0A030}.tblk.k2{border-left-color:#0E1E3C}.tblk.k3{border-left-color:#5D6880}
+.tblk.hot{background:#FFF1D1;box-shadow:0 0 0 2px #E0A030;z-index:2}
+.tblk.moved{background:#fff;box-shadow:0 0 0 2px #0046CE}
+.ly[data-i="4"] .tblk,.ly[data-i="0"] .tblk{opacity:1}
+.ly .alert{position:relative}
+.ly[data-i="4"] .alert,.ly[data-i="5"] .alert{margin-top:10px}
+
+</style>
+</head>
+<body data-section="platform">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/images/edtex-logo.png" width="282" height="120" alt="EDTEX home"></a>
+    <nav aria-label="Main">
+      <ul class="desktop">
+        <li><a href="why-edtex.html" data-nav="why">Why EDTEX</a></li>
+        <li class="dd" data-nav-group="platform"><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-platform" data-nav="platform">Platform<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5"/></svg></button><ul class="dd-menu" id="dd-platform"><li class="dd-h">Registro, for programme offices</li><li><a href="product-course-bidding.html">Elective course bidding</a></li><li><a href="product-registro-timetable-automation.html">Timetable automation</a></li><li><a href="product-registro-academic-exchange-automation.html">Student exchange</a></li><li><a href="product-registro-academic-erp.html">Academic ERP</a></li><li class="dd-h">Skynet, for placement offices</li><li><a href="product-skynet-placement-automation.html">Placement operations</a></li><li><a href="product-skynet-scheduler.html">Day 0 interview scheduling</a></li><li class="dd-h">Product tour</li><li><a href="product-tour.html">Course bidding tour</a></li><li><a href="product-tour-timetabling.html">Timetable automation tour</a></li><li><a href="product-tour-student-exchange.html">Student exchange tour</a></li><li class="dd-h">Services</li><li><a href="consulting.html">Consulting and custom AI</a></li><li><a href="products.html">All products</a></li></ul></li>
+        <li class="dd" data-nav-group="customers"><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-customers" data-nav="customers">Customers<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5"/></svg></button><ul class="dd-menu" id="dd-customers"><li><a href="case-studies.html">Case studies</a></li><li><a href="customer-stories.html">Customer stories</a></li></ul></li>
+        <li class="dd" data-nav-group="resources"><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-resources" data-nav="resources">Resources<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5"/></svg></button><ul class="dd-menu" id="dd-resources"><li><a href="insights.html">Guides and videos</a></li><li><a href="allocation-check.html">Allocation self-check</a></li><li><a href="faqs.html">FAQs</a></li></ul></li>
+        <li class="dd" data-nav-group="company"><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-company" data-nav="company">Company<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5"/></svg></button><ul class="dd-menu" id="dd-company"><li><a href="about-us.html">About us</a></li><li><a href="research-and-development.html">Research and development</a></li><li><a href="newsroom.html">Newsroom</a></li></ul></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a class="nav-signin" href="login.html">Sign in</a>
+      <a class="btn" href="request-a-demo.html">Request a demo</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="why-edtex.html" data-nav="why">Why EDTEX</a></li>
+      <li class="m-grp"><p>Platform</p><ul><li><a href="product-course-bidding.html">Elective course bidding</a></li><li><a href="product-registro-timetable-automation.html">Timetable automation</a></li><li><a href="product-registro-academic-exchange-automation.html">Student exchange</a></li><li><a href="product-registro-academic-erp.html">Academic ERP</a></li><li><a href="product-skynet-placement-automation.html">Placement operations</a></li><li><a href="product-skynet-scheduler.html">Day 0 interview scheduling</a></li><li><a href="product-tour.html">Product tour: course bidding</a></li><li><a href="product-tour-timetabling.html">Product tour: timetabling</a></li><li><a href="product-tour-student-exchange.html">Product tour: student exchange</a></li><li><a href="consulting.html">Consulting and custom AI</a></li><li><a href="products.html">All products</a></li></ul></li>
+      <li class="m-grp"><p>Customers</p><ul><li><a href="case-studies.html">Case studies</a></li><li><a href="customer-stories.html">Customer stories</a></li></ul></li>
+      <li class="m-grp"><p>Resources</p><ul><li><a href="insights.html">Guides and videos</a></li><li><a href="allocation-check.html">Allocation self-check</a></li><li><a href="faqs.html">FAQs</a></li></ul></li>
+      <li class="m-grp"><p>Company</p><ul><li><a href="about-us.html">About us</a></li><li><a href="research-and-development.html">Research and development</a></li><li><a href="newsroom.html">Newsroom</a></li></ul></li>
+      <li><a href="login.html">Sign in to your portal</a></li>
+      <li><a href="request-a-demo.html">Request a demo</a></li>
+    </ul>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero" aria-labelledby="h-pt">
+  <div class="wrap">
+    <nav class="crumb" aria-label="Breadcrumb"><a href="index.html">Home</a> / <a href="product-registro-timetable-automation.html">Timetable automation</a> / <span aria-current="page">Product tour</span></nav>
+    <div class="page-hero-grid">
+      <div>
+        <p class="kicker">Product tour · Registro Timetable Automation · about 1 minute</p>
+        <h1 id="h-pt">Watch a term's timetable built, changed and published</h1>
+      </div>
+      <p class="lede">A short tour that switches between the academic office, a faculty member and a student, from importing the term's data to publishing a clash-free timetable. It plays on its own; pause it or jump to any step.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec pt-sec" aria-labelledby="h-tour">
+  <div class="wrap">
+    <h2 id="h-tour" class="sr-only">Product tour</h2>
+    <div class="pt" id="pt">
+      <div class="pt-frame">
+        <div class="pt-canvas" id="pt-canvas" aria-hidden="true">
+          <div class="tw-bar"><span class="tdots"><i></i><i></i><i></i></span><b>Registro</b><span class="tw-path" id="tw-path">registro.edtex.in/timetable/term-3</span><span class="role " id="tw-role">Academic office</span></div>
+          <div class="tw-body"><div class="ly" data-i="0"></div><div class="ly" data-i="1"></div><div class="ly" data-i="2"></div><div class="ly" data-i="3"></div><div class="ly" data-i="4"></div><div class="ly" data-i="5"></div><div class="ly" data-i="6"></div></div>
+          <span class="tc" id="tc"><svg width="20" height="22" viewBox="0 0 20 22"><path d="M2 1l15 9-6.5 1.6L8 19z" fill="#0E1E3C" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg><i></i></span>
+        </div>
+        <div class="pt-end" id="pt-end" hidden>
+          <p class="pt-end-k">That was one term, start to finish.</p>
+          <p class="pt-end-h">Bring last term's timetable, and we will show you how Registro would build it.</p>
+          <div class="pt-end-a"><a class="btn btn-light" href="request-a-demo.html" data-track="tour_demo">Request a demo</a><button type="button" class="link link-light" id="pt-replay">Replay the tour</button></div>
+        </div>
+      </div>
+      <div class="pt-ctl">
+        <button type="button" class="pt-play" id="pt-play" aria-label="Pause the tour"><svg class="i-pause" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2h3v12H4zM9 2h3v12H9z" fill="currentColor"/></svg><svg class="i-play" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z" fill="currentColor"/></svg></button>
+        <ol class="pt-rail" id="pt-rail" style="grid-template-columns:repeat(7,1fr)"><li><button type="button" class="ch" data-i="0" aria-label="Step 1: Bring in the term's data"><span class="fill"><i></i></span><span class="lab"><b>1</b> Data</span></button></li><li><button type="button" class="ch" data-i="1" aria-label="Step 2: Faculty share their preferences"><span class="fill"><i></i></span><span class="lab"><b>2</b> Preferences</span></button></li><li><button type="button" class="ch" data-i="2" aria-label="Step 3: Set the rules once"><span class="fill"><i></i></span><span class="lab"><b>3</b> Rules</span></button></li><li><button type="button" class="ch" data-i="3" aria-label="Step 4: A full timetable in minutes"><span class="fill"><i></i></span><span class="lab"><b>4</b> Generate</span></button></li><li><button type="button" class="ch" data-i="4" aria-label="Step 5: Change one thing, keep the rest"><span class="fill"><i></i></span><span class="lab"><b>5</b> Adjust</span></button></li><li><button type="button" class="ch" data-i="5" aria-label="Step 6: Students see a clash-free week"><span class="fill"><i></i></span><span class="lab"><b>6</b> Students</span></button></li><li><button type="button" class="ch" data-i="6" aria-label="Step 7: Publish and report"><span class="fill"><i></i></span><span class="lab"><b>7</b> Publish</span></button></li></ol>
+      </div>
+      <div class="pt-cap" aria-live="polite">
+        <p class="pt-step"><span id="pt-n">Step 1 of 7</span><span class="pt-role " id="pt-role">Academic office</span></p>
+        <h3 id="pt-t">Bring in the term's data</h3>
+        <p id="pt-d">Courses, sections, faculty, rooms and holidays come in from your ERP. Registro checks them and points out anything missing before scheduling starts.</p>
+      </div>
+      <p class="pt-note">Simulation with sample data. Names, courses and figures are examples.</p>
+    </div>
+    <template id="tpl0"><div class="ap-side"><p class="ap-who">Academic office<small>Timetabling team</small></p><ul><li>Terms</li><li class="on">Data</li><li>Rules</li><li>Generate</li><li>Review</li><li>Publish</li></ul></div><div class="ap-main">
+<div class="ap-h"><b>Term III · Timetable data</b><span class="tag">Synced from Registro ERP</span></div>
+<ul class="imp"><li id="t1-i0"><span>Courses</span><b>142</b><em>Waiting</em></li><li id="t1-i1"><span>Sections and cohorts</span><b>38</b><em>Waiting</em></li><li id="t1-i2"><span>Faculty</span><b>64</b><em>Waiting</em></li><li id="t1-i3"><span>Rooms and labs</span><b>41</b><em>Waiting</em></li><li id="t1-i4"><span>Blocked slots and holidays</span><b>9</b><em>Waiting</em></li></ul>
+<span class="alert" id="t1-al">Room LT-4 has no seating capacity. <span class="fx" id="t1-fx">Fix</span> <span class="inp sml" id="t1-cap"></span></span>
+<span class="toast" id="t1-toast">All data checked. Ready to set the rules.</span>
+</div></template><template id="tpl1"><div class="ap-side"><p class="ap-who">Prof. A. Rao<small>Strategy area</small></p><ul><li>My timetable</li><li class="on">Preferences</li><li>Courses</li></ul></div><div class="ap-main">
+<div class="ap-h"><b>Teaching preferences · Term III</b><span class="tag">Due 20 Dec</span></div>
+<div class="two2"><div><div class="fg"><span></span><span class="d">Mon</span><span class="d">Tue</span><span class="d">Wed</span><span class="d">Thu</span><span class="d">Fri</span><span class="t">09:00</span><span class="fc" id="t2-c00"></span><span class="fc" id="t2-c01"></span><span class="fc" id="t2-c02"></span><span class="fc" id="t2-c03"></span><span class="fc" id="t2-c04"></span><span class="t">10:45</span><span class="fc" id="t2-c10"></span><span class="fc" id="t2-c11"></span><span class="fc" id="t2-c12"></span><span class="fc" id="t2-c13"></span><span class="fc" id="t2-c14"></span><span class="t">14:00</span><span class="fc" id="t2-c20"></span><span class="fc" id="t2-c21"></span><span class="fc" id="t2-c22"></span><span class="fc" id="t2-c23"></span><span class="fc" id="t2-c24"></span><span class="t">15:45</span><span class="fc" id="t2-c30"></span><span class="fc" id="t2-c31"></span><span class="fc" id="t2-c32"></span><span class="fc" id="t2-c33"></span><span class="fc" id="t2-c34"></span></div><p class="lg"><span><i class="ld1"></i>Preferred</span><span><i class="lna"></i>Not available</span></p></div>
+<div class="fside"><p class="tcap">Courses this term</p><p class="cl1">Corporate Strategy · PGP, 3 sections</p><p class="cl1">Strategy Lab · PGPX, 1 section</p>
+<p class="tcap" style="margin-top:18px">Load</p><span class="tck" id="t2-max">At most 2 sessions a day</span><span class="tck" id="t2-gap">No back-to-back sessions</span>
+<span class="ap-btn" id="t2-sub">Save preferences</span></div></div>
+<span class="toast" id="t2-toast">Preferences saved. The academic office sees them straight away.</span>
+</div></template><template id="tpl2"><div class="ap-side"><p class="ap-who">Academic office<small>Timetabling team</small></p><ul><li>Terms</li><li>Data</li><li class="on">Rules</li><li>Generate</li><li>Review</li><li>Publish</li></ul></div><div class="ap-main">
+<div class="ap-h"><b>Scheduling rules</b><span class="tag">Applies to all programmes</span></div>
+<div class="two3">
+<div class="box"><p class="tcap">Must always hold</p><span class="tck blk2" id="t3-h0">No teacher in two classes at once</span><span class="tck blk2" id="t3-h1">Room seats at least the section size</span><span class="tck blk2" id="t3-h2">No section in two classes at once</span><span class="tck blk2" id="t3-h3">Labs only in lab rooms</span><span class="tck blk2" id="t3-h4">Blocked slots and holidays respected</span></div>
+<div class="box"><p class="tcap">Preferences, by weight</p><div class="sld" id="t3-s0"><span>Faculty preferred slots</span><span class="st"><i data-v="80"></i></span><b>0</b></div><div class="sld" id="t3-s1"><span>Balanced daily load</span><span class="st"><i data-v="60"></i></span><b>0</b></div><div class="sld" id="t3-s2"><span>Fewer gaps for students</span><span class="st"><i data-v="50"></i></span><b>0</b></div></div>
+</div>
+<span class="ap-btn" id="t3-save">Save rules</span>
+</div></template><template id="tpl3"><div class="ap-side"><p class="ap-who">Academic office<small>Timetabling team</small></p><ul><li>Terms</li><li>Data</li><li>Rules</li><li class="on">Generate</li><li>Review</li><li>Publish</li></ul></div><div class="ap-main">
+<div class="ap-h"><b>Generate · Term III</b><span class="tag">3 programmes · 38 sections</span></div>
+<span class="ap-btn" id="t4-run">Generate timetable</span>
+<div class="kpis" style="margin-top:18px"><div><b><span id="t4-pl">0</span> / 1,124</b><span>sessions placed</span></div><div><b id="t4-cl">0</b><span>clashes with a must-hold rule</span></div><div><b><span id="t4-pf">0</span>%</b><span>faculty preferences met</span></div></div>
+<div class="prog"><i id="t4-bar"></i></div>
+<ol class="tsteps"><li id="t4-k0">Placing fixed and shared sessions</li><li id="t4-k1">Placing electives across programmes</li><li id="t4-k2">Balancing faculty load</li><li id="t4-k3">Reducing gaps for students</li></ol>
+<span class="toast" id="t4-toast">Draft timetable ready in 3 min 40 s</span>
+</div></template><template id="tpl4"><div class="ap-side"><p class="ap-who">Academic office<small>Timetabling team</small></p><ul><li>Terms</li><li>Data</li><li>Rules</li><li>Generate</li><li class="on">Review</li><li>Publish</li></ul></div><div class="ap-main">
+<div class="ap-h"><b>PGP Year 1 · Section B</b><span class="tag on">0 clashes</span></div>
+<div class="ttw"><div class="wk"><span></span><span class="d">Mon</span><span class="d">Tue</span><span class="d">Wed</span><span class="d">Thu</span><span class="d">Fri</span><span class="t">09:00</span><span class="cel"></span><span class="cel"></span><span class="cel"></span><span class="cel"></span><span class="cel"></span><span class="t">10:45</span><span class="cel"></span><span class="cel"></span><span class="cel"></span><span class="cel"></span><span class="cel"></span><span class="t">14:00</span><span class="cel"></span><span class="cel"></span><span class="cel"></span><span class="cel"></span><span class="cel"></span><span class="t">15:45</span><span class="cel"></span><span class="cel"></span><span class="cel"></span><span class="cel"></span><span class="cel"></span></div><div class="blks"><span class="tblk " id="t5-b0" style="--c:0;--r:0"><b>Corporate Strategy</b><small>Rao · LT-1</small></span><span class="tblk " id="t5-b1" style="--c:2;--r:0"><b>Corporate Strategy</b><small>Rao · LT-1</small></span><span class="tblk k1" id="t5-b2" style="--c:1;--r:1"><b>Pricing</b><small>Shah · LT-3</small></span><span class="tblk k2" id="t5-b3" style="--c:3;--r:1"><b>Marketing II</b><small>Iyer · LT-2</small></span><span class="tblk k3" id="t5-b4" style="--c:2;--r:2"><b>Negotiation</b><small>Menon · SR-4</small></span><span class="tblk k1" id="t5-b5" style="--c:4;--r:2"><b>Operations</b><small>Das · LT-1</small></span><span class="tblk k3" id="t5-b6" style="--c:0;--r:3"><b>Analytics Lab</b><small>Gupta · Lab 2</small></span><span class="tblk k2" id="t5-b7" style="--c:3;--r:3"><b>Leadership</b><small>Nair · SR-2</small></span></div></div>
+<span class="alert" id="t5-al">Prof. Iyer is not available on Thursdays from next week. <span class="fx" id="t5-fx">Regenerate affected sessions</span></span>
+<span class="toast" id="t5-toast">1 session moved. 0 clashes. Nothing else changed.</span>
+</div></template><template id="tpl5"><div class="ap-side"><p class="ap-who">Meera K.<small>PGP Year 1, Section B</small></p><ul><li class="on">My timetable</li><li>Courses</li><li>Exams</li></ul></div><div class="ap-main">
+<div class="ap-h"><b>My timetable · Week 3</b><span class="ap-btn sml ghost" id="t6-cal">Add to my calendar</span></div>
+<div class="ttw"><div class="wk"><span></span><span class="d">Mon</span><span class="d">Tue</span><span class="d">Wed</span><span class="d">Thu</span><span class="d">Fri</span><span class="t">09:00</span><span class="cel"></span><span class="cel"></span><span class="cel"></span><span class="cel"></span><span class="cel"></span><span class="t">10:45</span><span class="cel"></span><span class="cel"></span><span class="cel"></span><span class="cel"></span><span class="cel"></span><span class="t">14:00</span><span class="cel"></span><span class="cel"></span><span class="cel"></span><span class="cel"></span><span class="cel"></span><span class="t">15:45</span><span class="cel"></span><span class="cel"></span><span class="cel"></span><span class="cel"></span><span class="cel"></span></div><div class="blks"><span class="tblk " id="t6-b0" style="--c:0;--r:0"><b>Corporate Strategy</b><small>LT-1</small></span><span class="tblk " id="t6-b1" style="--c:2;--r:0"><b>Corporate Strategy</b><small>LT-1</small></span><span class="tblk k1" id="t6-b2" style="--c:1;--r:1"><b>Pricing</b><small>LT-3</small></span><span class="tblk k2" id="t6-b3" style="--c:1;--r:2"><b>Marketing II</b><small>LT-2</small></span><span class="tblk k3" id="t6-b4" style="--c:2;--r:2"><b>Negotiation</b><small>SR-4</small></span><span class="tblk k1" id="t6-b5" style="--c:4;--r:2"><b>Operations</b><small>LT-1</small></span><span class="tblk k3" id="t6-b6" style="--c:0;--r:3"><b>Analytics Lab</b><small>Lab 2</small></span><span class="tblk k2" id="t6-b7" style="--c:3;--r:3"><b>Leadership</b><small>SR-2</small></span></div></div>
+<span class="alert" id="t6-ch">Changed: Marketing II moves to Tuesday 14:00, room LT-2.</span>
+<span class="toast" id="t6-toast">Added to your calendar. Future changes update it automatically.</span>
+</div></template><template id="tpl6"><div class="ap-side"><p class="ap-who">Academic office<small>Timetabling team</small></p><ul><li>Terms</li><li>Data</li><li>Rules</li><li>Generate</li><li>Review</li><li class="on">Publish</li></ul></div><div class="ap-main">
+<div class="ap-h"><b>Publish · Term III</b><span class="tag" id="t7-st">Ready to publish</span></div>
+<div class="kpis"><div><b><span id="t7-ru">0</span>%</b><span>room use across the week</span></div><div><b><span id="t7-fl">0</span>%</b><span>faculty with at most 2 sessions a day</span></div><div><b><span id="t7-pm">0</span>%</b><span>faculty preferences met</span></div></div>
+<ul class="imp">
+ <li id="t7-r0"><span>Students (3 programmes)</span><b>612</b><em>Not sent</em></li>
+ <li id="t7-r1"><span>Faculty</span><b>64</b><em>Not sent</em></li>
+ <li id="t7-r2"><span>Registro ERP and room booking</span><b>Sync</b><em>Not sent</em></li>
+</ul>
+<span class="ap-btn" id="t7-pub">Publish timetable</span>
+<span class="toast" id="t7-toast">Published to 612 students and 64 faculty</span>
+</div></template>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="h-next">
+  <div class="wrap">
+    <div class="head"><h2 id="h-next">Where to go from here</h2><p>The tour shows one term. These pages show how it runs at real institutions.</p></div>
+    <ul class="pt-next"><li><a href="product-registro-timetable-automation.html"><b>Registro Timetable Automation</b><span>Constraints, faculty preferences, regeneration and reports, on one page.</span><em>See the product</em></a></li><li><a href="case-study-iim-calcutta-registro-course-bidding-multiprogramme-timetabling-automation-implementation.html"><b>IIM Calcutta case study</b><span>Timetable creation time cut by 70% with conflict-free scheduling.</span><em>Read the case study</em></a></li><li><a href="blog-what-is-timetable-scheduling-automation.html"><b>What is timetable automation?</b><span>A plain guide to how constraint-based scheduling works.</span><em>Read the guide</em></a></li></ul>
+  </div>
+</section>
+
+<section class="cs-cta" aria-labelledby="h-close">
+  <div class="wrap cs-cta-grid">
+    <div>
+      <h2 id="h-close">Bring last term's timetable to a call</h2>
+      <p>The first call is a 30 to 45 minute discovery session. We map how your office runs the process today, then show you EDTEX configured to your own rules.</p>
+      <ol class="cs-cta-steps">
+        <li><b>Discovery call</b><span>30 to 45 minutes</span></li>
+        <li><b>Tailored demonstration</b><span>Built around your rules</span></li>
+        <li><b>Pilot and deploy</b><span>Scoped, with training</span></li>
+      </ol>
+    </div>
+    <div class="cs-cta-card">
+      <div class="cs-cta-person"><img src="assets/images/arun-portrait.jpg" alt="" width="56" height="56"><p>You will speak with<br><b>Arun Korupolu</b>Co-founder &amp; CRO</p></div>
+      <a class="btn btn-light cs-cta-btn" href="request-a-demo.html">Request a demo</a>
+      <p class="cs-cta-note">We reply within one business day.<br>Prefer email? <a href="mailto:connect@edtex.in">connect@edtex.in</a></p>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="brand"><img src="assets/images/edtex-logo.png" width="282" height="120" alt="EDTEX"></div>
+        <p>Academic operations software for business schools, law schools and universities. Hyderabad, India.</p>
+        <p style="margin-top:10px"><a href="mailto:connect@edtex.in">connect@edtex.in</a></p>
+      </div>
+      <div>
+        <h2 class="ft-h">Platform</h2>
+        <ul>
+          <li><a href="product-course-bidding.html">Elective course bidding</a></li>
+          <li><a href="product-registro-timetable-automation.html">Timetable automation</a></li>
+          <li><a href="product-registro-academic-exchange-automation.html">Student exchange</a></li>
+          <li><a href="product-registro-academic-erp.html">Academic ERP</a></li>
+          <li><a href="product-skynet-placement-automation.html">Placement operations</a></li>
+          <li><a href="product-skynet-scheduler.html">Day 0 interview scheduling</a></li>
+          <li><a href="consulting.html">Consulting and custom AI</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="ft-h">Customers</h2>
+        <ul>
+          <li><a href="case-studies.html">Case studies</a></li>
+          <li><a href="customer-stories.html">Customer stories</a></li>
+          <li><a href="why-edtex.html">Why EDTEX</a></li>
+          <li><a href="request-a-demo.html">Request a demo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="ft-h">Resources</h2>
+        <ul>
+          <li><a href="insights.html">Guides and videos</a></li>
+          <li><a href="allocation-check.html">Allocation self-check</a></li>
+          <li><a href="faqs.html">FAQs</a></li>
+          <li><a href="research-and-development.html">Research and development</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="ft-h">Company</h2>
+        <ul>
+          <li><a href="about-us.html">About us</a></li>
+          <li><a href="newsroom.html">Newsroom</a></li>
+          <li><a href="request-a-demo.html">Contact</a></li>
+          <li><a href="privacy-policy.html">Privacy policy</a></li>
+          <li><a href="terms-conditions.html">Terms and conditions</a></li>
+          <li><a href="cookie-policy.html">Cookie policy</a></li>
+          <li><a href="sitemap.html">Site map</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-affil affil-strip" aria-label="Affiliations and compliance">
+      <div class="as-row">
+    <div class="as-group">
+      <p class="as-label">Memberships</p>
+      <ul>
+          <li><img src="assets/affiliations/aacsb.png" alt="AACSB Business Education Alliance member" title="AACSB Business Education Alliance member"></li>
+          <li><img src="assets/affiliations/csea.png" alt="Career Services &amp; Employer Alliance" title="Career Services &amp; Employer Alliance"></li>
+      </ul>
+    </div>
+    <div class="as-group">
+      <p class="as-label">Supported by</p>
+      <ul>
+          <li><img src="assets/affiliations/dpiit.png" alt="DPIIT-recognised startup, Startup India" title="DPIIT-recognised startup, Startup India"></li>
+          <li><img src="assets/affiliations/microsoft-founders-hub.png" alt="Microsoft for Startups Founders Hub" title="Microsoft for Startups Founders Hub"></li>
+          <li><img src="assets/affiliations/google-startups.png" alt="Google for Startups" title="Google for Startups"></li>
+          <li><img src="assets/affiliations/iprs.png" alt="IPRS, Indian Placement Reporting Standards" title="IPRS, Indian Placement Reporting Standards"></li>
+      </ul>
+    </div>
+    <div class="as-group">
+      <p class="as-label">Data protection</p>
+      <ul>
+          <li class="round"><img src="assets/affiliations/dpdp.png" alt="Aligned with India's DPDP Act, 2023" title="Aligned with India's DPDP Act, 2023"></li>
+          <li class="round"><img src="assets/affiliations/gdpr.png" alt="Aligned with EU GDPR" title="Aligned with EU GDPR"></li>
+          <li class="round"><img src="assets/affiliations/soc2.png" alt="AICPA SOC 2" title="AICPA SOC 2"></li>
+      </ul>
+    </div>
+  </div>
+    </div>
+    <div class="foot-base">
+      <span>© 2026 EDTEX. Winspire Educational Solutions Private Limited. CIN U74999TG2016PTC110546.</span>
+      <span>Aligned with India's DPDP Act 2023 and EU GDPR</span>
+    </div>
+  </div>
+</footer>
+<script src="js/site.js"></script>
+<script>
+(function(){
+var RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var CH=[["office", "Bring in the term's data", "Courses, sections, faculty, rooms and holidays come in from your ERP. Registro checks them and points out anything missing before scheduling starts."], ["faculty", "Faculty share their preferences", "Each faculty member marks preferred and unavailable slots and their daily load once, instead of sending emails to the office."], ["office", "Set the rules once", "The office separates what must always hold, such as no clashes and room capacity, from preferences, which it weighs by importance."], ["office", "A full timetable in minutes", "The solver places every session across programmes, keeps every must-hold rule and meets as many preferences as it can."], ["office", "Change one thing, keep the rest", "When a faculty member becomes unavailable, Registro moves only the affected sessions. Everything else stays where it was."], ["student", "Students see a clash-free week", "Students and faculty get a live timetable with rooms, synced to their calendars and updated when anything changes."], ["office", "Publish and report", "The office publishes to everyone at once, syncs the ERP and room booking, and sees room use and faculty load at a glance."]];var ROLES={"office": {"label": "Academic office", "path": "registro.edtex.in/timetable/term-3", "cls": ""}, "faculty": {"label": "Faculty view", "path": "registro.edtex.in/faculty/preferences", "cls": "fa"}, "student": {"label": "Student view", "path": "registro.edtex.in/student/timetable", "cls": "st"}};var TOUR="product-tour-timetabling";
+var root=document.getElementById('pt'),cv=document.getElementById('pt-canvas'),frame=cv.parentNode,layers=[].slice.call(cv.querySelectorAll('.ly')),
+    tc=document.getElementById('tc'),role=document.getElementById('tw-role'),path=document.getElementById('tw-path'),
+    play=document.getElementById('pt-play'),chs=[].slice.call(document.querySelectorAll('.ch')),end=document.getElementById('pt-end');
+var scale=1;function fit(){scale=frame.clientWidth/1000;cv.style.transform='scale('+scale+')';frame.style.height=(560*scale)+'px';}
+fit();window.addEventListener('resize',fit);
+var L=null;function q(s){return L.querySelector(s);}
+function cur(sel){var el=typeof sel==='string'?q(sel):sel;if(!el)return;var r=el.getBoundingClientRect(),c=cv.getBoundingClientRect();
+  var x=(r.left-c.left)/scale+Math.min(r.width/scale*0.5,60),y=(r.top-c.top)/scale+r.height/scale*0.6;tc.style.transform='translate('+x+'px,'+y+'px)';}
+function clk(sel){tc.classList.remove('clk');void tc.offsetWidth;tc.classList.add('clk');var el=sel&&q(sel);if(el&&el.classList.contains('ap-btn')){el.classList.add('press');setTimeout(function(){el.classList.remove('press');},220);}}
+function on(sel){var el=q(sel);if(el)el.classList.add('on');}
+function txt(sel,v){var el=q(sel);if(el)el.textContent=v;}
+function focus(sel){[].forEach.call(L.querySelectorAll('.inp.focus'),function(e){e.classList.remove('focus');});var el=q(sel);if(el)el.classList.add('focus');}
+function type(at,sel,str,gap){var c=[];for(var i=1;i<=str.length;i++)(function(k){c.push({at:at+k*(gap||110),fn:function(){txt(sel,str.slice(0,k));}});})(i);return c;}
+function fmt(n){return Math.round(n).toLocaleString('en-US');}
+function clock(sec){sec=Math.max(0,Math.round(sec));var h=Math.floor(sec/3600),m=Math.floor(sec%3600/60),s=sec%60;return (h<10?'0':'')+h+':'+(m<10?'0':'')+m+':'+(s<10?'0':'')+s;}
+
+var S=[
+ {d:8800,c:[{at:300,fn:function(){cur('.imp');}}].concat([0,1,2,3,4].map(function(k){return {at:500+k*650,fn:function(){var li=q('#t1-i'+k);li.classList.add('run');li.querySelector('em').textContent='Importing';}};}),
+   [0,1,2,3,4].map(function(k){return {at:1000+k*650,fn:function(){var li=q('#t1-i'+k);li.classList.remove('run');li.classList.add('ok');li.querySelector('em').textContent='Checked';}};}),
+   [{at:4300,fn:function(){on('#t1-al');}},{at:4700,fn:function(){cur('#t1-fx');}},{at:5200,fn:function(){clk();focus('#t1-cap');}}],type(5300,'#t1-cap','120'),
+   [{at:6100,fn:function(){focus('#none');var a=q('#t1-al');a.classList.add('ok');}},{at:6500,fn:function(){on('#t1-toast');}}])},
+ {d:9600,c:[{at:300,fn:function(){cur('#t2-c00');}},{at:700,fn:function(){clk();q('#t2-c00').classList.add('pref');}},
+   {at:1100,fn:function(){cur('#t2-c02');}},{at:1500,fn:function(){clk();q('#t2-c02').classList.add('pref');}},
+   {at:1900,fn:function(){cur('#t2-c21');}},{at:2300,fn:function(){clk();q('#t2-c21').classList.add('pref');}},
+   {at:2800,fn:function(){cur('#t2-c04');}}].concat([0,1,2,3].map(function(r){return {at:3200+r*250,fn:function(){q('#t2-c'+r+'4').classList.add('na');if(r)cur('#t2-c'+r+'4');}};}),
+   [{at:4700,fn:function(){cur('#t2-max');}},{at:5100,fn:function(){clk();on('#t2-max');}},{at:5500,fn:function(){cur('#t2-gap');}},{at:5900,fn:function(){clk();on('#t2-gap');}},
+    {at:6600,fn:function(){cur('#t2-sub');}},{at:7100,fn:function(){clk('#t2-sub');}},{at:7400,fn:function(){on('#t2-toast');}}])},
+ {d:9000,c:[{at:300,fn:function(){cur('#t3-h0');}}].concat([0,1,2,3,4].map(function(k){return {at:600+k*420,fn:function(){on('#t3-h'+k);if(k%2==0)clk();}};}),
+   [{at:3000,fn:function(){cur('#t3-s0 .st');}}],
+   [0,1,2].map(function(k){return {at:3300+k*1100,dur:900,fn:function(p){var s=q('#t3-s'+k),i=s.querySelector('i'),v=+i.getAttribute('data-v');i.style.width=(v*p)+'%';s.querySelector('b').textContent=Math.round(v*p);if(p<0.1)cur(s.querySelector('.st'));}};}),
+   [{at:6800,fn:function(){cur('#t3-save');}},{at:7300,fn:function(){clk('#t3-save');}}])},
+ {d:9600,c:[{at:300,fn:function(){cur('#t4-run');}},{at:900,fn:function(){clk('#t4-run');}},
+   {at:1100,dur:5200,fn:function(p){q('#t4-bar').style.width=(p*100)+'%';txt('#t4-pl',fmt(1124*p));txt('#t4-pf',Math.round(92*Math.min(1,p*1.15)));}},
+   {at:1100,fn:function(){q('#t4-k0').className='run';}},{at:2400,fn:function(){q('#t4-k0').className='fin';q('#t4-k1').className='run';}},
+   {at:3700,fn:function(){q('#t4-k1').className='fin';q('#t4-k2').className='run';}},{at:5000,fn:function(){q('#t4-k2').className='fin';q('#t4-k3').className='run';}},
+   {at:6300,fn:function(){q('#t4-k3').className='fin';}},{at:6600,fn:function(){on('#t4-toast');}}]},
+ {d:9800,c:[{at:200,fn:function(){[].forEach.call(L.querySelectorAll('.tblk'),function(b){b.classList.add('on');});cur('.ttw');}},
+   {at:1800,fn:function(){on('#t5-al');}},{at:2200,fn:function(){var b=q('#t5-b3');b.classList.add('hot');cur(b);}},
+   {at:3600,fn:function(){cur('#t5-fx');}},{at:4100,fn:function(){clk();}},
+   {at:4600,fn:function(){var b=q('#t5-b3');b.style.setProperty('--c','1');b.style.setProperty('--r','2');cur(b);}},
+   {at:5600,fn:function(){q('#t5-b3').classList.remove('hot');q('#t5-b3').classList.add('moved');}},{at:6000,fn:function(){on('#t5-toast');}}]},
+ {d:8600,c:[{at:200,fn:function(){cur('.ttw');}}].concat([0,1,2,3,4,5,6,7].map(function(k){return {at:500+k*240,fn:function(){on('#t6-b'+k);}};}),
+   [{at:2900,fn:function(){on('#t6-ch');q('#t6-b3').classList.add('moved');cur('#t6-b3');}},
+    {at:4600,fn:function(){cur('#t6-cal');}},{at:5100,fn:function(){clk('#t6-cal');}},{at:5400,fn:function(){on('#t6-toast');}}])},
+ {d:9000,c:[{at:200,dur:2200,fn:function(p){txt('#t7-ru',Math.round(78*p));txt('#t7-fl',Math.round(100*p));txt('#t7-pm',Math.round(92*p));}},
+   {at:2800,fn:function(){cur('#t7-pub');}},{at:3300,fn:function(){clk('#t7-pub');var t=q('#t7-st');t.textContent='Published';t.classList.add('on');}}].concat(
+   [0,1,2].map(function(k){return {at:3700+k*600,fn:function(){var li=q('#t7-r'+k);li.classList.add('ok');li.querySelector('em').textContent=k==2?'Synced':'Sent';}};}),
+   [{at:5800,fn:function(){on('#t7-toast');}}])}
+];
+var i=0,t=0,playing=false,user=false,last=0,fired={},ended=false,raf=0;
+function enter(n){i=n;t=0;fired={};ended=false;end.hidden=true;
+  layers.forEach(function(l,k){if(k===n){l.innerHTML=document.getElementById('tpl'+k).innerHTML;l.classList.add('on');}else l.classList.remove('on');});
+  L=layers[n];var R=ROLES[CH[n][0]];role.textContent=R.label;role.className='role '+R.cls;path.textContent=R.path;
+  document.getElementById('pt-n').textContent='Step '+(n+1)+' of '+S.length;var pr=document.getElementById('pt-role');pr.textContent=R.label;pr.className='pt-role '+R.cls;
+  document.getElementById('pt-t').textContent=CH[n][1];document.getElementById('pt-d').textContent=CH[n][2];
+  chs.forEach(function(c,k){c.classList.toggle('cur',k===n);if(k===n)c.setAttribute('aria-current','step');else c.removeAttribute('aria-current');});
+  if(RM||!playing&&user){t=S[n].d;run();}
+  rail();
+  if(window.edtexTrack)edtexTrack('tour_step',{tour:TOUR,step:n+1});}
+function run(){var sc=S[i];sc.c.forEach(function(c,k){if(c.dur){if(t>=c.at&&!fired[k]){var p=Math.min(1,(t-c.at)/c.dur);c.fn(p);if(p>=1)fired[k]=1;}}else if(t>=c.at&&!fired[k]){fired[k]=1;c.fn();}});}
+function rail(){chs.forEach(function(c,k){c.querySelector('.fill i').style.width=(k<i?100:k>i?0:Math.min(100,t/S[i].d*100))+'%';});}
+function tick(now){if(!playing){raf=0;return;}if(!last)last=now;t+=Math.min(100,now-last);last=now;run();rail();
+  if(t>=S[i].d){if(i<S.length-1)enter(i+1);else{finish();return;}}raf=requestAnimationFrame(tick);}
+function finish(){playing=false;ended=true;end.hidden=false;setBtn();if(window.edtexTrack)edtexTrack('tour_complete',{tour:TOUR});}
+function start(){if(RM)return;if(ended){enter(0);}playing=true;last=0;cv.classList.remove('paused');setBtn();if(!raf)raf=requestAnimationFrame(tick);}
+function stop(){playing=false;cv.classList.add('paused');setBtn();}
+function setBtn(){play.classList.toggle('is-paused',!playing);play.setAttribute('aria-label',playing?'Pause the tour':(ended?'Replay the tour':'Play the tour'));}
+play.addEventListener('click',function(){if(playing){user=true;stop();}else{user=false;start();}});
+chs.forEach(function(c,k){c.addEventListener('click',function(){var was=playing;enter(k);if(was||(!user&&!RM)){start();}else{t=S[k].d;run();rail();}});});
+document.getElementById('pt-replay').addEventListener('click',function(){user=false;enter(0);start();});
+enter(0);setBtn();
+if(RM){t=S[0].d;run();rail();tc.style.display='none';play.hidden=true;}
+else if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){if(!user&&!ended)start();}else if(playing){stop();}});},{threshold:.45}).observe(frame);}
+else start();
+document.addEventListener('visibilitychange',function(){if(document.hidden&&playing)stop();});
+})();
+</script>
+</body>
+</html>

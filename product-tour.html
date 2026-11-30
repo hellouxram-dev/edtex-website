@@ -152,7 +152,6 @@
 .toast.on{opacity:1;transform:none}
 .tb{background:#fff;border:1px solid #DCE1EA;border-radius:6px;overflow:hidden}
 .th,.tr{display:grid;grid-template-columns:1fr 170px 130px;align-items:center;gap:10px;padding:10px 16px}
-.ly[data-i="2"] .th,.ly[data-i="2"] .tr{grid-template-columns:1fr 100px 130px 160px}
 .th{font-size:12px;font-weight:600;color:#4A5468;background:#F5F7FA;border-bottom:1px solid #DCE1EA}
 .tr{border-bottom:1px solid #EEF1F5;transition:background .3s}
 .tr:last-child{border-bottom:0}
@@ -270,6 +269,13 @@ button.link{background:none;border:0;padding:12px 0;font:inherit;font-weight:500
   .pt-cap{padding:16px 18px}
 }
 
+.role.fa,.pt-role.fa{background:#0046CE;color:#fff}
+.pt-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 auto 20px;max-width:1080px}
+.pt-tabs a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--rule);border-radius:999px;background:#fff;color:var(--ink);font-weight:500;text-decoration:none}
+.pt-tabs a:hover{border-color:var(--ink)}
+.pt-tabs a[aria-current="page"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.ly[data-i="2"] .th,.ly[data-i="2"] .tr{grid-template-columns:1fr 100px 130px 160px}
+
 </style>
 </head>
 <body data-section="platform">
@@ -280,7 +286,7 @@ button.link{background:none;border:0;padding:12px 0;font:inherit;font-weight:500
     <nav aria-label="Main">
       <ul class="desktop">
         <li><a href="why-edtex.html" data-nav="why">Why EDTEX</a></li>
-        <li class="dd" data-nav-group="platform"><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-platform" data-nav="platform">Platform<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5"/></svg></button><ul class="dd-menu" id="dd-platform"><li class="dd-h">Registro, for programme offices</li><li><a href="product-course-bidding.html">Elective course bidding</a></li><li><a href="product-registro-timetable-automation.html">Timetable automation</a></li><li><a href="product-registro-academic-exchange-automation.html">Student exchange</a></li><li><a href="product-registro-academic-erp.html">Academic ERP</a></li><li class="dd-h">Skynet, for placement offices</li><li><a href="product-skynet-placement-automation.html">Placement operations</a></li><li><a href="product-skynet-scheduler.html">Day 0 interview scheduling</a></li><li class="dd-h">Services</li><li><a href="consulting.html">Consulting and custom AI</a></li><li><a href="product-tour.html">Product tour (1 minute)</a></li><li><a href="products.html">All products</a></li></ul></li>
+        <li class="dd" data-nav-group="platform"><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-platform" data-nav="platform">Platform<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5"/></svg></button><ul class="dd-menu" id="dd-platform"><li class="dd-h">Registro, for programme offices</li><li><a href="product-course-bidding.html">Elective course bidding</a></li><li><a href="product-registro-timetable-automation.html">Timetable automation</a></li><li><a href="product-registro-academic-exchange-automation.html">Student exchange</a></li><li><a href="product-registro-academic-erp.html">Academic ERP</a></li><li class="dd-h">Skynet, for placement offices</li><li><a href="product-skynet-placement-automation.html">Placement operations</a></li><li><a href="product-skynet-scheduler.html">Day 0 interview scheduling</a></li><li class="dd-h">Product tour</li><li><a href="product-tour.html">Course bidding tour</a></li><li><a href="product-tour-timetabling.html">Timetable automation tour</a></li><li><a href="product-tour-student-exchange.html">Student exchange tour</a></li><li class="dd-h">Services</li><li><a href="consulting.html">Consulting and custom AI</a></li><li><a href="products.html">All products</a></li></ul></li>
         <li class="dd" data-nav-group="customers"><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-customers" data-nav="customers">Customers<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5"/></svg></button><ul class="dd-menu" id="dd-customers"><li><a href="case-studies.html">Case studies</a></li><li><a href="customer-stories.html">Customer stories</a></li></ul></li>
         <li class="dd" data-nav-group="resources"><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-resources" data-nav="resources">Resources<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5"/></svg></button><ul class="dd-menu" id="dd-resources"><li><a href="insights.html">Guides and videos</a></li><li><a href="allocation-check.html">Allocation self-check</a></li><li><a href="faqs.html">FAQs</a></li></ul></li>
         <li class="dd" data-nav-group="company"><button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-company" data-nav="company">Company<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5"/></svg></button><ul class="dd-menu" id="dd-company"><li><a href="about-us.html">About us</a></li><li><a href="research-and-development.html">Research and development</a></li><li><a href="newsroom.html">Newsroom</a></li></ul></li>
@@ -295,7 +301,7 @@ button.link{background:none;border:0;padding:12px 0;font:inherit;font-weight:500
   <div class="mobile-menu" id="mobile-menu">
     <ul>
       <li><a href="why-edtex.html" data-nav="why">Why EDTEX</a></li>
-      <li class="m-grp"><p>Platform</p><ul><li><a href="product-course-bidding.html">Elective course bidding</a></li><li><a href="product-registro-timetable-automation.html">Timetable automation</a></li><li><a href="product-registro-academic-exchange-automation.html">Student exchange</a></li><li><a href="product-registro-academic-erp.html">Academic ERP</a></li><li><a href="product-skynet-placement-automation.html">Placement operations</a></li><li><a href="product-skynet-scheduler.html">Day 0 interview scheduling</a></li><li><a href="consulting.html">Consulting and custom AI</a></li><li><a href="product-tour.html">Product tour (1 minute)</a></li><li><a href="products.html">All products</a></li></ul></li>
+      <li class="m-grp"><p>Platform</p><ul><li><a href="product-course-bidding.html">Elective course bidding</a></li><li><a href="product-registro-timetable-automation.html">Timetable automation</a></li><li><a href="product-registro-academic-exchange-automation.html">Student exchange</a></li><li><a href="product-registro-academic-erp.html">Academic ERP</a></li><li><a href="product-skynet-placement-automation.html">Placement operations</a></li><li><a href="product-skynet-scheduler.html">Day 0 interview scheduling</a></li><li><a href="product-tour.html">Product tour: course bidding</a></li><li><a href="product-tour-timetabling.html">Product tour: timetabling</a></li><li><a href="product-tour-student-exchange.html">Product tour: student exchange</a></li><li><a href="consulting.html">Consulting and custom AI</a></li><li><a href="products.html">All products</a></li></ul></li>
       <li class="m-grp"><p>Customers</p><ul><li><a href="case-studies.html">Case studies</a></li><li><a href="customer-stories.html">Customer stories</a></li></ul></li>
       <li class="m-grp"><p>Resources</p><ul><li><a href="insights.html">Guides and videos</a></li><li><a href="allocation-check.html">Allocation self-check</a></li><li><a href="faqs.html">FAQs</a></li></ul></li>
       <li class="m-grp"><p>Company</p><ul><li><a href="about-us.html">About us</a></li><li><a href="research-and-development.html">Research and development</a></li><li><a href="newsroom.html">Newsroom</a></li></ul></li>
@@ -324,7 +330,7 @@ button.link{background:none;border:0;padding:12px 0;font:inherit;font-weight:500
     <div class="pt" id="pt">
       <div class="pt-frame">
         <div class="pt-canvas" id="pt-canvas" aria-hidden="true">
-          <div class="tw-bar"><span class="tdots"><i></i><i></i><i></i></span><b>Registro</b><span class="tw-path" id="tw-path">registro.edtex.in</span><span class="role" id="tw-role">Programme office</span></div>
+          <div class="tw-bar"><span class="tdots"><i></i><i></i><i></i></span><b>Registro</b><span class="tw-path" id="tw-path">registro.edtex.in/office/round-2</span><span class="role " id="tw-role">Programme office</span></div>
           <div class="tw-body"><div class="ly" data-i="0"></div><div class="ly" data-i="1"></div><div class="ly" data-i="2"></div><div class="ly" data-i="3"></div><div class="ly" data-i="4"></div><div class="ly" data-i="5"></div><div class="ly" data-i="6"></div></div>
           <span class="tc" id="tc"><svg width="20" height="22" viewBox="0 0 20 22"><path d="M2 1l15 9-6.5 1.6L8 19z" fill="#0E1E3C" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg><i></i></span>
         </div>
@@ -336,10 +342,10 @@ button.link{background:none;border:0;padding:12px 0;font:inherit;font-weight:500
       </div>
       <div class="pt-ctl">
         <button type="button" class="pt-play" id="pt-play" aria-label="Pause the tour"><svg class="i-pause" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2h3v12H4zM9 2h3v12H9z" fill="currentColor"/></svg><svg class="i-play" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z" fill="currentColor"/></svg></button>
-        <ol class="pt-rail" id="pt-rail"><li><button type="button" class="ch" data-i="0" aria-label="Step 1: Set the rules once"><span class="fill"><i></i></span><span class="lab"><b>1</b> Set rules</span></button></li><li><button type="button" class="ch" data-i="1" aria-label="Step 2: Students spend their points"><span class="fill"><i></i></span><span class="lab"><b>2</b> Bid</span></button></li><li><button type="button" class="ch" data-i="2" aria-label="Step 3: Live status while the round is open"><span class="fill"><i></i></span><span class="lab"><b>3</b> Live status</span></button></li><li><button type="button" class="ch" data-i="3" aria-label="Step 4: The office watches demand live"><span class="fill"><i></i></span><span class="lab"><b>4</b> Monitor</span></button></li><li><button type="button" class="ch" data-i="4" aria-label="Step 5: Allocation in minutes"><span class="fill"><i></i></span><span class="lab"><b>5</b> Allocate</span></button></li><li><button type="button" class="ch" data-i="5" aria-label="Step 6: Results, timetable and waitlist"><span class="fill"><i></i></span><span class="lab"><b>6</b> Results</span></button></li><li><button type="button" class="ch" data-i="6" aria-label="Step 7: Every decision on record"><span class="fill"><i></i></span><span class="lab"><b>7</b> Audit</span></button></li></ol>
+        <ol class="pt-rail" id="pt-rail" style="grid-template-columns:repeat(7,1fr)"><li><button type="button" class="ch" data-i="0" aria-label="Step 1: Set the rules once"><span class="fill"><i></i></span><span class="lab"><b>1</b> Set rules</span></button></li><li><button type="button" class="ch" data-i="1" aria-label="Step 2: Students spend their points"><span class="fill"><i></i></span><span class="lab"><b>2</b> Bid</span></button></li><li><button type="button" class="ch" data-i="2" aria-label="Step 3: Live status while the round is open"><span class="fill"><i></i></span><span class="lab"><b>3</b> Live status</span></button></li><li><button type="button" class="ch" data-i="3" aria-label="Step 4: The office watches demand live"><span class="fill"><i></i></span><span class="lab"><b>4</b> Monitor</span></button></li><li><button type="button" class="ch" data-i="4" aria-label="Step 5: Allocation in minutes"><span class="fill"><i></i></span><span class="lab"><b>5</b> Allocate</span></button></li><li><button type="button" class="ch" data-i="5" aria-label="Step 6: Results, timetable and waitlist"><span class="fill"><i></i></span><span class="lab"><b>6</b> Results</span></button></li><li><button type="button" class="ch" data-i="6" aria-label="Step 7: Every decision on record"><span class="fill"><i></i></span><span class="lab"><b>7</b> Audit</span></button></li></ol>
       </div>
       <div class="pt-cap" aria-live="polite">
-        <p class="pt-step"><span id="pt-n">Step 1 of 7</span><span class="pt-role" id="pt-role">Programme office</span></p>
+        <p class="pt-step"><span id="pt-n">Step 1 of 7</span><span class="pt-role " id="pt-role">Programme office</span></p>
         <h3 id="pt-t">Set the rules once</h3>
         <p id="pt-d">The programme office enters its own bidding policy: points, credit limits, seat caps and a written tie-break rule. Registro applies them to every student.</p>
       </div>
@@ -410,11 +416,7 @@ button.link{background:none;border:0;padding:12px 0;font:inherit;font-weight:500
 <section class="sec" aria-labelledby="h-next">
   <div class="wrap">
     <div class="head"><h2 id="h-next">Where to go from here</h2><p>The tour shows one round. These pages show how it runs at real institutions, and how your own process compares.</p></div>
-    <ul class="pt-next">
-      <li><a href="product-course-bidding.html"><b>Registro Course Bidding</b><span>Every feature, rule type and integration, on one page.</span><em>See the product</em></a></li>
-      <li><a href="case-study-iim-rohtak-registro-course-bidding-implementation.html"><b>IIM Rohtak case study</b><span>How a full bidding cycle runs end to end in under 60 minutes.</span><em>Read the case study</em></a></li>
-      <li><a href="allocation-check.html"><b>Allocation self-check</b><span>Six questions on how fair and fast your own process is today.</span><em>Start the self-check</em></a></li>
-    </ul>
+    <ul class="pt-next"><li><a href="product-course-bidding.html"><b>Registro Course Bidding</b><span>Every feature, rule type and integration, on one page.</span><em>See the product</em></a></li><li><a href="case-study-iim-rohtak-registro-course-bidding-implementation.html"><b>IIM Rohtak case study</b><span>How a full bidding cycle runs end to end in under 60 minutes.</span><em>Read the case study</em></a></li><li><a href="allocation-check.html"><b>Allocation self-check</b><span>Six questions on how fair and fast your own process is today.</span><em>Start the self-check</em></a></li></ul>
   </div>
 </section>
 
@@ -526,7 +528,7 @@ button.link{background:none;border:0;padding:12px 0;font:inherit;font-weight:500
 <script>
 (function(){
 var RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-var CH=[["office", "Set the rules once", "The programme office enters its own bidding policy: points, credit limits, seat caps and a written tie-break rule. Registro applies them to every student."], ["student", "Students spend their points", "Each student shares 100 points across the electives they want most, seeing last round's clearing bids and their credit count as they go."], ["student", "Live status while the round is open", "Students see whether each bid is winning and can move points before the round closes, without writing to the office."], ["office", "The office watches demand live", "Bids, participation and demand against seats update in real time, so oversubscribed electives show up early."], ["office", "Allocation in minutes", "When the round closes, Registro applies the rules in order and checks the timetable. The office reviews the result, then publishes it."], ["student", "Results, timetable and waitlist", "Students get their electives and a clash-free timetable. Waitlisted seats move automatically during add/drop."], ["office", "Every decision on record", "If a student appeals, the office can show every bid and every rule that decided the outcome, and export it for the committee."]];
+var CH=[["office", "Set the rules once", "The programme office enters its own bidding policy: points, credit limits, seat caps and a written tie-break rule. Registro applies them to every student."], ["student", "Students spend their points", "Each student shares 100 points across the electives they want most, seeing last round's clearing bids and their credit count as they go."], ["student", "Live status while the round is open", "Students see whether each bid is winning and can move points before the round closes, without writing to the office."], ["office", "The office watches demand live", "Bids, participation and demand against seats update in real time, so oversubscribed electives show up early."], ["office", "Allocation in minutes", "When the round closes, Registro applies the rules in order and checks the timetable. The office reviews the result, then publishes it."], ["student", "Results, timetable and waitlist", "Students get their electives and a clash-free timetable. Waitlisted seats move automatically during add/drop."], ["office", "Every decision on record", "If a student appeals, the office can show every bid and every rule that decided the outcome, and export it for the committee."]];var ROLES={"office": {"label": "Programme office", "path": "registro.edtex.in/office/round-2", "cls": ""}, "student": {"label": "Student view", "path": "registro.edtex.in/student/bids", "cls": "st"}};var TOUR="product-tour";
 var root=document.getElementById('pt'),cv=document.getElementById('pt-canvas'),frame=cv.parentNode,layers=[].slice.call(cv.querySelectorAll('.ly')),
     tc=document.getElementById('tc'),role=document.getElementById('tw-role'),path=document.getElementById('tw-path'),
     play=document.getElementById('pt-play'),chs=[].slice.call(document.querySelectorAll('.ch')),end=document.getElementById('pt-end');
@@ -582,19 +584,18 @@ var S=[
 var i=0,t=0,playing=false,user=false,last=0,fired={},ended=false,raf=0;
 function enter(n){i=n;t=0;fired={};ended=false;end.hidden=true;
   layers.forEach(function(l,k){if(k===n){l.innerHTML=document.getElementById('tpl'+k).innerHTML;l.classList.add('on');}else l.classList.remove('on');});
-  L=layers[n];var st=CH[n][0]==='student';role.textContent=st?'Student view':'Programme office';role.classList.toggle('st',st);
-  path.textContent=st?'registro.edtex.in/student/bids':'registro.edtex.in/office/round-2';
-  document.getElementById('pt-n').textContent='Step '+(n+1)+' of '+S.length;var pr=document.getElementById('pt-role');pr.textContent=st?'Student view':'Programme office';pr.classList.toggle('st',st);
+  L=layers[n];var R=ROLES[CH[n][0]];role.textContent=R.label;role.className='role '+R.cls;path.textContent=R.path;
+  document.getElementById('pt-n').textContent='Step '+(n+1)+' of '+S.length;var pr=document.getElementById('pt-role');pr.textContent=R.label;pr.className='pt-role '+R.cls;
   document.getElementById('pt-t').textContent=CH[n][1];document.getElementById('pt-d').textContent=CH[n][2];
   chs.forEach(function(c,k){c.classList.toggle('cur',k===n);if(k===n)c.setAttribute('aria-current','step');else c.removeAttribute('aria-current');});
   if(RM||!playing&&user){t=S[n].d;run();}
   rail();
-  if(window.edtexTrack)edtexTrack('tour_step',{step:n+1});}
+  if(window.edtexTrack)edtexTrack('tour_step',{tour:TOUR,step:n+1});}
 function run(){var sc=S[i];sc.c.forEach(function(c,k){if(c.dur){if(t>=c.at&&!fired[k]){var p=Math.min(1,(t-c.at)/c.dur);c.fn(p);if(p>=1)fired[k]=1;}}else if(t>=c.at&&!fired[k]){fired[k]=1;c.fn();}});}
 function rail(){chs.forEach(function(c,k){c.querySelector('.fill i').style.width=(k<i?100:k>i?0:Math.min(100,t/S[i].d*100))+'%';});}
 function tick(now){if(!playing){raf=0;return;}if(!last)last=now;t+=Math.min(100,now-last);last=now;run();rail();
   if(t>=S[i].d){if(i<S.length-1)enter(i+1);else{finish();return;}}raf=requestAnimationFrame(tick);}
-function finish(){playing=false;ended=true;end.hidden=false;setBtn();if(window.edtexTrack)edtexTrack('tour_complete');}
+function finish(){playing=false;ended=true;end.hidden=false;setBtn();if(window.edtexTrack)edtexTrack('tour_complete',{tour:TOUR});}
 function start(){if(RM)return;if(ended){enter(0);}playing=true;last=0;cv.classList.remove('paused');setBtn();if(!raf)raf=requestAnimationFrame(tick);}
 function stop(){playing=false;cv.classList.add('paused');setBtn();}
 function setBtn(){play.classList.toggle('is-paused',!playing);play.setAttribute('aria-label',playing?'Pause the tour':(ended?'Replay the tour':'Play the tour'));}
